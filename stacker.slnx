@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="stacker/stacker.vcxproj" Id="9d70ac8b-4fa7-4147-993b-7b56cfd95286" />
+</Solution>
