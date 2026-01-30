@@ -139,10 +139,6 @@
     <ClCompile Include="text.c" />
   </ItemGroup>
   <ItemGroup>
-    <Image Include="..\..\..\..\Alex\Downloads\timTexas.png" />
-    <Image Include="..\..\..\..\Alex\Pictures\chrisScopingAtYouEMOJI02.png" />
-  </ItemGroup>
-  <ItemGroup>
     <ClInclude Include="bubble.h" />
     <ClInclude Include="game.h" />
     <ClInclude Include="init_sdl.h" />

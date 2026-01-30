@@ -12,7 +12,7 @@
 
 #define SDL_FLAGS SDL_INIT_VIDEO
 
-#define WINDOW_TITLE "Hascvideojuego"
+#define WINDOW_TITLE "Stacker"
 #define WINDOW_WIDTH 350
 #define WINDOW_HEIGHT 750
 

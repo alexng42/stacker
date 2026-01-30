@@ -144,20 +144,19 @@ void game_events(struct Game* g) {
 							break;
 						}
 
-						// 3. Apply the "Chop" to the player before saving to stack
+						// chop the block
 						g->player->rect.x = new_left;
 						g->player->rect.w = new_width;
 					}
 
-					// Save the (now trimmed) block to the stack
+					// save the chopped block to the stack
 					g->stack[g->placed_count] = g->player->rect;
 					g->placed_count++;
 
-					// Move up for next row
+					// move up to next row
 					g->player->rect.y -= BOX_HEIGHT;
 
-					// Ensure the width is snapped to your BOX_WIDTH units
-					// This prevents "partial" blocks if your movement isn't grid-snapped
+					// snap the width
 					g->player->rect.w = floor(g->player->rect.w / BOX_WIDTH) * BOX_WIDTH;
 				}
 				break;

@@ -13,9 +13,6 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
-    <Filter Include="Resource Files\images">
-      <UniqueIdentifier>{d0c00dd9-3ea7-4e34-9256-557f00061cbb}</UniqueIdentifier>
-    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.c">
@@ -39,14 +36,6 @@
     <ClCompile Include="bubble.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-  </ItemGroup>
-  <ItemGroup>
-    <Image Include="..\..\..\..\Alex\Downloads\timTexas.png">
-      <Filter>Resource Files\images</Filter>
-    </Image>
-    <Image Include="..\..\..\..\Alex\Pictures\chrisScopingAtYouEMOJI02.png">
-      <Filter>Resource Files\images</Filter>
-    </Image>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="main.h">

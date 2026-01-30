@@ -27,7 +27,7 @@ bool game_init_sdl(struct Game* g) {
 		return false;
 	}
 
-	SDL_Surface* icon_surf = IMG_Load("images/bikehasconeFace01.png");
+	SDL_Surface* icon_surf = IMG_Load("images/block.jpg");
 	if (icon_surf == NULL) { // Check for null pointer
 		fprintf(stderr, "Error loading surface image: %s\n", SDL_GetError());
 		return false;
